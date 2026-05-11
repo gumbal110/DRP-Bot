@@ -1,0 +1,130 @@
+:root {
+  color-scheme: light;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  background: #f2ead2;
+  color: #2d2a26;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #f6e7ca 0%, #f7e1b5 100%);
+}
+
+.dni-card {
+  width: 600px;
+  height: 350px;
+  border-radius: 28px;
+  background: linear-gradient(180deg, #fbf3e5 0%, #f1d3a8 100%);
+  box-shadow: 0 20px 40px rgba(45, 42, 38, 0.18);
+  border: 1px solid rgba(95, 68, 31, 0.15);
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.dni-header {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 22px;
+}
+
+.dni-title {
+  font-size: 1.45rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  color: #5b421d;
+}
+
+.dni-subtitle {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #7f652f;
+}
+
+.dni-body {
+  display: flex;
+  gap: 20px;
+  height: calc(100% - 72px);
+}
+
+.dni-photo {
+  flex: 0 0 210px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e7d2b1;
+  border-radius: 18px;
+  border: 1px solid rgba(109, 86, 57, 0.2);
+}
+
+.photo-placeholder {
+  width: 160px;
+  height: 215px;
+  background: #c3b29a;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  color: #5a4324;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.dni-details {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex: 1;
+}
+
+.field-group,
+.field-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field-grid {
+  flex-direction: row;
+  gap: 16px;
+}
+
+.field-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #7c5e2b;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.field-value {
+  display: inline-block;
+  padding: 10px 14px;
+  background: rgba(255, 255, 255, 0.78);
+  border-radius: 12px;
+  border: 1px solid rgba(110, 82, 40, 0.12);
+  color: #2f2315;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.field-grid > div {
+  flex: 1;
+}
+
+@media (max-width: 640px) {
+  .dni-card {
+    width: 92%;
+    height: auto;
+  }
+
+  .dni-body {
+    flex-direction: column;
+  }
+
+  .dni-photo {
+    width: 100%;
+  }
+}
